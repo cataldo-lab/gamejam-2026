@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piggy Pet - Tamagotchi Pixel</title>
+  <link rel="stylesheet" href="./src/css/styles.css" />
+</head>
+<body>
+  <main id="app">
+    <div class="game-card">
+      <header class="header">
+        <h1>🐷 PIGGY PET</h1>
+        <p id="pet-name" class="subtitle">Cargando...</p>
+      </header>
+
+      <section class="scene">
+        <canvas id="pet-canvas" width="160" height="160"></canvas>
+        <div id="pet-status" class="pet-status"></div>
+      </section>
+
+      <section id="stats-container" class="stats"></section>
+
+      <section id="actions-container" class="actions"></section>
+
+      <section id="message-log" class="log"></section>
+
+      <footer class="footer">
+        <button id="reset-btn" class="btn-reset">↻ Reiniciar</button>
+        <span id="age-display">Edad: 0d</span>
+      </footer>
+    </div>
+  </main>
+
+  <script type="module" src="./src/js/main.js"></script>
+</body>
+</html>
